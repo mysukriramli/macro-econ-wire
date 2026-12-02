@@ -8,8 +8,8 @@
 - **Agent Directive:** Monitor historical baselines.
 
 ### Effective Federal Funds Rate (`FEDFUNDS`)
-- **Current Rate:** 3.88 (Date: 2026-10-01)
-- **Delta:** 0.13 ↑
+- **Current Rate:** 3.88 (Date: 2026-11-01)
+- **Delta:** 0.0 →
 - **Agent Directive:** Monitor historical baselines.
 
 ### US Unemployment Rate (`UNRATE`)

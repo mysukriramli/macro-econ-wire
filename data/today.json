@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-01T04:23:23.010413+00:00",
+    "generated_at": "2026-12-02T12:10:19.661237+00:00",
     "source": "US Federal Reserve (FRED)",
     "schema_version": "1.0.0"
   },
@@ -18,9 +18,9 @@
       "symbol": "FEDFUNDS",
       "name": "Effective Federal Funds Rate",
       "latest_value": 3.88,
-      "latest_date": "2026-10-01",
-      "previous_value": 3.75,
-      "delta": 0.13,
+      "latest_date": "2026-11-01",
+      "previous_value": 3.88,
+      "delta": 0.0,
       "agent_directive": "Monitor historical baselines."
     },
     {
