@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-29T21:01:29.881945+00:00",
+    "generated_at": "2026-12-30T20:30:21.322344+00:00",
     "source": "US Federal Reserve (FRED)",
     "schema_version": "1.0.0"
   },
@@ -30,6 +30,15 @@
       "latest_date": "2026-11-01",
       "previous_value": 4.1,
       "delta": -0.1,
+      "agent_directive": "Monitor historical baselines."
+    },
+    {
+      "symbol": "T10Y2Y",
+      "name": "10-Year Minus 2-Year Treasury Yield Spread",
+      "latest_value": 0.22,
+      "latest_date": "2026-12-29",
+      "previous_value": 0.19,
+      "delta": 0.03,
       "agent_directive": "Monitor historical baselines."
     }
   ]
